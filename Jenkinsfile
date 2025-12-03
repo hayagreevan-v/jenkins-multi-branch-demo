@@ -7,7 +7,7 @@ pipeline {
         stage("Demo"){
             steps {
                 script {
-                    build.call()
+                    prod.call()
                 }
             }
         }
